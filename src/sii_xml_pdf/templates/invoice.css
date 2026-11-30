@@ -70,6 +70,10 @@ html, body {
      hace que el min-content del bloque sea chico, para que la palabra larga no
      ensanche la columna y empuje al recuadro. */
   overflow-wrap: anywhere;
+  /* Una razón social larga (p. ej. «CONSTRUCCION INDUSTRIALIZADA CON MOLDAJE DE ALUMINIO
+     SPA») llenaba la columna hasta el borde y quedaba pegada al recuadro rojo. Aire fijo
+     a la derecha, no `column-gap`, para no depender del soporte de grid del motor. */
+  padding-right: 6mm;
 }
 #informations {
   border: 2px solid #d32f2f;
